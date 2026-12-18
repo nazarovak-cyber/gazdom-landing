@@ -18,6 +18,8 @@ a{color:#FFB070}a:hover{color:#FFD2A8}
 @keyframes flow{to{stroke-dashoffset:-48}}
 @keyframes marq{to{transform:translateX(-50%)}}
 @keyframes up{from{opacity:0;transform:translateY(28px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.2}}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 .btn{position:relative;overflow:hidden;transition:transform .25s,background .25s,border-color .25s,color .25s}
 .btn:hover{transform:translateY(-3px) scale(1.03)}
@@ -44,7 +46,7 @@ a{color:#FFB070}a:hover{color:#FFD2A8}
 <span style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: 20px; letter-spacing: .5px">ГАЗ<span style="color: #FF7A1A">ДОМ</span></span>
 </a>
 <nav class="nav" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500">
-<a href="#why">Почему мы</a><a href="#steps">Этапы</a><a href="#price">Стоимость</a><a href="#form">Заявка</a>
+<a href="#why">Почему мы</a><a href="#astro">Гороскоп</a><a href="#steps">Этапы</a><a href="#price">Стоимость</a><a href="#form">Заявка</a>
 </nav>
 <a href="#form" class="btn" style="text-decoration: none; background: #FF7A1A; color: #120A02; font-weight: 600; font-size: 15px; padding: 13px 22px; border-radius: 999px; animation: glow 2.4s ease-in-out infinite">Оставить заявку</a>
 </header>
@@ -122,6 +124,45 @@ a{color:#FFB070}a:hover{color:#FFD2A8}
 <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#3DA9FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
 <h3 style="font-family: Unbounded, sans-serif; font-size: 19px; margin: 20px 0 10px">Гарантия и сервис</h3>
 <p style="margin: 0; color: #9AA4BA; line-height: 1.6; font-size: 15px">Гарантия на работы по договору и обслуживание газового оборудования после пуска.</p>
+</div>
+</div>
+</section>
+
+<!-- ASTRO -->
+<section id="astro" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 40px">
+<div style="position: relative; border: 1px solid #2A2140; border-radius: 36px; overflow: hidden; background: radial-gradient(circle at 75% 50%, #1E1433, #0B0F19 65%); padding: 56px 48px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0; position: relative">
+<div style="font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: #C9A7FF; font-weight: 600">Газовый гороскоп</div>
+<h2 style="font-family: Unbounded, sans-serif; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; margin: 16px 0 0">Звёзды сказали: <span style="color: #FF7A1A; text-shadow: 0 0 36px rgba(255,122,26,.6)">пора включать газ</span></h2>
+<p style="font-size: 18px; line-height: 1.6; color: #B7C0D4; margin: 22px 0 0">2026 по восточному календарю — год <b style="color: #fff">Огненной Лошади</b>. Следом идёт 2027 — год <b style="color: #fff">Огненной Козы</b>. Два огненных года подряд — астрологи в один голос советуют завести в доме свой огонь. Голубой, ровный и по счётчику.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 28px">
+<div style="padding: 18px; border-radius: 18px; background: rgba(255,255,255,.04); border: 1px solid #2A2140"><div style="font-family: Unbounded, sans-serif; font-size: 15px; color: #FF9A4D">Огонь</div><div style="font-size: 14px; color: #9AA4BA; margin-top: 6px; line-height: 1.5">Овен, Лев, Стрелец: ваша стихия — котёл на газу.</div></div>
+<div style="padding: 18px; border-radius: 18px; background: rgba(255,255,255,.04); border: 1px solid #2A2140"><div style="font-family: Unbounded, sans-serif; font-size: 15px; color: #8BD48B">Земля</div><div style="font-size: 14px; color: #9AA4BA; margin-top: 6px; line-height: 1.5">Телец, Дева, Козерог: практично, выгодно, по смете.</div></div>
+<div style="padding: 18px; border-radius: 18px; background: rgba(255,255,255,.04); border: 1px solid #2A2140"><div style="font-family: Unbounded, sans-serif; font-size: 15px; color: #7CC4FF">Воздух и Вода</div><div style="font-size: 14px; color: #9AA4BA; margin-top: 6px; line-height: 1.5">Остальным — тёплые полы и горячий душ без бойлера.</div></div>
+</div>
+<a href="#form" class="btn" style="display: inline-block; margin-top: 32px; text-decoration: none; background: #FF7A1A; color: #120A02; font-weight: 600; font-size: 17px; padding: 18px 32px; border-radius: 999px; animation: glow 2.4s ease-in-out infinite">Успеть в год Лошади</a>
+<div style="font-size: 12px; color: #6F7891; margin-top: 14px">Гороскоп — шутка. Тёплый дом — всерьёз.</div>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center">
+<svg viewBox="0 0 360 360" style="width: 100%; max-width: 380px; height: auto; overflow: visible" role="img" aria-label="Звёздный круг с пламенем в центре">
+<g style="transform-origin: 180px 180px; animation: spin 40s linear infinite">
+<circle cx="180" cy="180" r="160" fill="none" stroke="#3A2D5C" stroke-width="2"></circle>
+<circle cx="180" cy="180" r="128" fill="none" stroke="#3A2D5C" stroke-width="1" stroke-dasharray="4 8"></circle>
+<g stroke="#C9A7FF" stroke-width="2" stroke-linecap="round">
+<line x1="180" y1="20" x2="180" y2="44"></line><line x1="260" y1="41" x2="248" y2="62"></line><line x1="319" y1="100" x2="298" y2="112"></line><line x1="340" y1="180" x2="316" y2="180"></line><line x1="319" y1="260" x2="298" y2="248"></line><line x1="260" y1="319" x2="248" y2="298"></line><line x1="180" y1="340" x2="180" y2="316"></line><line x1="100" y1="319" x2="112" y2="298"></line><line x1="41" y1="260" x2="62" y2="248"></line><line x1="20" y1="180" x2="44" y2="180"></line><line x1="41" y1="100" x2="62" y2="112"></line><line x1="100" y1="41" x2="112" y2="62"></line>
+</g>
+<circle cx="180" cy="20" r="6" fill="#FF7A1A" style="filter: drop-shadow(0 0 8px #FF7A1A)"></circle>
+</g>
+<g fill="#E9DDFF">
+<circle cx="70" cy="70" r="2" style="animation: twinkle 2s ease-in-out infinite"></circle><circle cx="300" cy="60" r="2.5" style="animation: twinkle 2.6s .4s ease-in-out infinite"></circle><circle cx="320" cy="300" r="2" style="animation: twinkle 3s .8s ease-in-out infinite"></circle><circle cx="50" cy="290" r="2.5" style="animation: twinkle 2.2s 1.2s ease-in-out infinite"></circle><circle cx="240" cy="110" r="1.6" style="animation: twinkle 1.8s .6s ease-in-out infinite"></circle>
+</g>
+<circle cx="180" cy="180" r="70" fill="rgba(255,122,26,.12)" style="transform-origin: 180px 180px; animation: ping 3s ease-out infinite"></circle>
+<g style="transform-origin: 180px 230px; animation: flick .9s ease-in-out infinite">
+<path d="M180 120c12 32 44 48 44 88a44 44 0 0 1-88 0c0-22 14-38 22-44 0 15 7 24 15 24 0-22-8-42 7-68z" fill="url(#fl2)"></path>
+<path d="M180 202c10 10 17 17 17 27a17 17 0 0 1-34 0c0-7 3-14 17-27z" fill="#BFE3FF"></path>
+</g>
+<defs><linearGradient id="fl2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3DA9FF"></stop><stop offset=".45" stop-color="#FF7A1A"></stop><stop offset="1" stop-color="#FFD27A"></stop></linearGradient></defs>
+</svg>
 </div>
 </div>
 </section>
